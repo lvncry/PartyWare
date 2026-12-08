@@ -4,6 +4,8 @@
 # PARTY BOTS
 ### Internal Mod Menu
 
+| VERSION | 1.0.0 |
+
 [![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge&logo=windows)](https://www.microsoft.com/windows)
 [![Type](https://img.shields.io/badge/Menu-Internal-purple?style=for-the-badge)]()
 [![Status](https://img.shields.io/badge/Status-Undetected-brightgreen?style=for-the-badge)]()
